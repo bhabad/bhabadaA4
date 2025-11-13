@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aki's Astrophotography</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/picnic">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+<body>
+<!-- Header (mobile-first) -->
+  <header class="topnav container" id="myTopnav">
+  <a class="brand" href="#welcome">Aki's Astrophotography</a>
+
+  <!-- Links (hidden on mobile, shown when the hamburger is tapped) -->
+  <div id="myLinks">
+    <a href="#welcome">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hamburger icon (top-right) -->
+  <a href="javascript:void(0);" class="icon" aria-label="Toggle navigation" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+</header>
+
+
+  <main>
+<!-- “Welcome” card area (mobile-first full-width) -->
+    <section id="welcome" class="welcome container">
+      <div class="card">
+        <h1>Night Sky Guides</h1>
+        <p>Simple tips for capturing the Night Sky from an amateur astrophotographer.</p>
+        <a href="#gallery" class="btn-cta">See the sky</a>
+      </div>
+    </section>
+
+
+    <!-- Form area (email must validate with @; submit clears form. No backend hooked up) -->
+    <section id="contact" class="contact container">
+      <form class="astro-form card" action="#">
+        <h2>Get the Astro Checklist</h2>
+
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Optional" />
+
+
+        <label for="email">Email</label>        
+        <!-- only email format needs to be valid -->
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+        <button class="btn-gradient" type="submit">Send me the checklist</button>
+        
+      </form>
+    </section>
+
+    <!-- 3 responsive images with hover animation via @keyframes -->
+    <section id="gallery" class="gallery container">
+
+      <figure class="shot">
+        <img src="media/IMG_9920.JPG" alt="Andromeda Galaxy: multiple photos stacked taken with a DSLR camera + star tracker" />
+        <figcaption>Andromeda Galaxy: multiple photos stacked taken with a DSLR camera + star tracker</figcaption>
+      </figure>
+
+      <figure class="shot">
+        <img src="media/IMG_9986 2.jpeg" alt="30 second iPhone exposure" />
+        <figcaption>30 second iPhone exposure</figcaption>
+      </figure>
+
+      <figure class="shot">
+        <img src="media/m42.JPEG" alt="M42: the Orion Nebula, multiple photos stacked taken with a DSLR camera + star tracker" />
+        <figcaption>M42: the Orion Nebula, multiple photos stacked taken with a DSLR camera + star tracker</figcaption>
+      </figure>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <small>&copy; Aki's Astrophotography</small>
+  </footer>
+
+  <!-- JavaScript for mobile nav toggle, https://www.w3schools.com/howto/howto_js_mobile_navbar.asp -->
+  <script>
+  function myFunction() {
+    var x = document.getElementById("myLinks");
+    x.style.display = (x.style.display === "block") ? "none" : "block";
+  }
+
+  </script>
+
+
+
+</body>
+</html>
